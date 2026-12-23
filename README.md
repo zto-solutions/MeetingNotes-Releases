@@ -3,6 +3,10 @@
 Hier liegen die fertigen Versionen von **Notierwerk**, einer portablen Windows-App, die Besprechungen aufnimmt,
 transkribiert und auswertet, vollständig auf dem eigenen Rechner.
 
+**Notierwerk im Video** (mit Ton; die gezeigten Besprechungen sind erfunden):
+
+https://github.com/user-attachments/assets/38d3500b-b05f-4402-8582-689b2f123752
+
 - Jede Version steht unter [Releases](https://github.com/zto-solutions/MeetingNotes-Releases/releases) als
   ZIP-Datei bereit (`Notierwerk-<version>-win-x64-portable.zip`).
 - Bis Version 0.15.3 hieß die App **Mitschrift**; die Pakete dieser Versionen tragen noch den alten Namen
